@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "fbbcodes-adultbookbox-worker",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "b17f32cf-9bed-4cf7-bcbc-114841f13373",
+			"database_name": "fbbcodes-adultbookbox"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
